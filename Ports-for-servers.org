@@ -1,0 +1,7 @@
+|   server  |  port  |
+|paymentapiplatserv||
+|paymentsetupserv||
+|paymentexecutionserv||
+|teplanningserv||
+|txnfulfillmentserv||
+|riskunifiedgatewayserv||
